@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love's Punjabi Nation | Menu & Ordering</title>
+    <style>
+        :root {
+            --brand-red: #8b0000;
+            --text-dark: #333;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --zomato: #CB202D;
+            --swiggy: #FC8019;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* Improved Side-Aligned Header */
+        header {
+            background-color: var(--white);
+            border-bottom: 3px solid var(--brand-red);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .brand-area h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: var(--brand-red);
+            text-transform: uppercase;
+        }
+
+        .brand-area p {
+            margin: 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .side-location a {
+            color: var(--brand-red);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            border: 1px solid var(--brand-red);
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .side-location a:hover {
+            background-color: var(--brand-red);
+            color: white;
+        }
+
+        /* Menu Container */
+        .container {
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 25px;
+            background: var(--white);
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            border-bottom: 2px solid var(--brand-red);
+            color: var(--brand-red);
+            padding-bottom: 5px;
+            margin-top: 35px;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .item-name { font-weight: 500; }
+        .price { font-weight: 700; color: #444; }
+
+        /* Footer & Ordering Section */
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            background: #1a1a1a;
+            color: #efefef;
+            margin-top: 40px;
+        }
+
+        .order-section {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .order-btn {
+            padding: 12px 25px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            min-width: 160px;
+        }
+
+        .zomato-btn { background-color: var(--zomato); }
+        .swiggy-btn { background-color: var(--swiggy); }
+        
+        .order-btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        .call-link {
+            display: block;
+            margin-top: 25px;
+            color: #ccc;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="brand-area">
+        <h1>Punjabi Nation</h1>
+        <p>Authentic North Indian Cuisine</p>
+    </div>
+    <div class="side-location">
+        <a href="https://maps.google.com/maps?vet=10CAAQoqAOahcKEwjoo82n-ZWUAxUAAAAAHQAAAAAQBQ..i&rlz=1C1CHBF_enIN987IN987&pvq=CgwvZy8xMjR0MmYydGQiEwoNcHVuamFiIG5hdGlvbhACGAM&lqi=Cg1wdW5qYWIgbmF0aW9uSKyWmpGTgoCACFodEAAQARgBIg1wdW5qYWIgbmF0aW9uKgYIAhAAEAGSARJwdW5qYWJpX3Jlc3RhdXJhbnQ&fvr=1&cs=1&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a52674109ebaf75:0x3a1fc2f342b4987d" target="_blank">
+            📍 Find Us In Chennai
+        </a>
+    </div>
+</header>
+
+<div class="container">
+    <h2 class="section-title">Popular Starters</h2>
+    <div class="menu-item"><span class="item-name">Paneer Crunchy</span><span class="price">310</span></div>
+    <div class="menu-item"><span class="item-name">Chicken 65</span><span class="price">400</span></div>
+    <div class="menu-item"><span class="item-name">Hara Bhara Kabab</span><span class="price">310</span></div>
+
+    <h2 class="section-title">Signature Mains</h2>
+    <div class="menu-item"><span class="item-name">Paneer Butter Masala</span><span class="price">320</span></div>
+    <div class="menu-item"><span class="item-name">Butter Chicken</span><span class="price">410</span></div>
+    <div class="menu-item"><span class="item-name">Dal Makhani</span><span class="price">280</span></div>
+
+    <h2 class="section-title">Breads & Biryani</h2>
+    <div class="menu-item"><span class="item-name">Butter Naan</span><span class="price">70</span></div>
+    <div class="menu-item"><span class="item-name">Amritsari Kulcha</span><span class="price">110</span></div>
+    <div class="menu-item"><span class="item-name">Mutton Biryani</span><span class="price">350</span></div>
+</div>
+
+<footer>
+    <p style="font-size: 1.2rem; margin-bottom: 20px;">Order Your Favorites Online</p>
+    
+    <div class="order-section">
+        <a href="https://www.zomato.com/chennai/punjabi-nation-guindy/order?v=o2" target="_blank" class="order-btn zomato-btn">Order on ZOMATO</a>
+        <a href="https://www.swiggy.com/city/chennai/punjabi-nation-guindy-guindy-rest25263?utm_source=GooglePlaceOrder&utm_campaign=GoogleMap&is_retargeting=true&media_source=GooglePlaceOrder" target="_blank" class="order-btn swiggy-btn">Order on SWIGGY</a>
+    </div>
+
+    <a href="tel:09840594433" class="call-link">Call us: <strong>+91 98405 94433</strong></a>
+    <p style="margin-top: 30px; font-size: 0.8rem; color: #555;">© 2025 Love's Punjabi Nation. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
